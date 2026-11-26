@@ -147,6 +147,7 @@ The dataset is downloaded automatically on first run through `kagglehub`
 ├── heart_disease_prediction.ipynb
 ├── README.md
 ├── requirements.txt
+├── LICENSE
 └── image/
 ```
 
